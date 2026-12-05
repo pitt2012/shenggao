@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Node. frontend/dist is built after clone (`npm run build` in frontend/).
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local data, secrets, and recordings. Never commit settings or API keys.
+.shenggao/
+.env
+.env.*
+settings.json
+secrets.json
+*.pem
+*.key
+
+# Audio the app writes next to notes
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# macOS and local app bundles
+.DS_Store
+*.app/
+macapp/build/
